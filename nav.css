@@ -1,0 +1,13 @@
+ nav li {
+            list-style: none;
+            display: inline-block;
+            margin: 15px;
+
+       }
+       nav li a:hover{
+           color: red;
+       }
+
+       nav li a{
+            text-decoration: none;
+}  
